@@ -1,0 +1,9 @@
+requests
+pandas
+PyPDF2
+psycopg2-binary
+sentence-transformers
+python-dotenv
+tqdm
+torch
+langchain
